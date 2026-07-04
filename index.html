@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Joshua Rennê">
+    <meta name="description" content="Página Inicial">
+    <title>Home | Site Pessoal</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="./index.html" class="logo">Site Pessoal</a>
+            <button id="menu-toggle" aria-label="Abrir menu">☰</button>
+            <nav id="main-menu">
+                <ul>
+                    <li><a href="./index.html" class="active">Home</a></li>
+                    <li><a href="./sobre.html">Sobre</a></li>
+                    <li><a href="./portfolio.html">Portfólio</a></li>
+                    <li><a href="./contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <main>
+        <section>
+            <div></div>
+            <h1> Olá, seja bem-vindo!</h1>
+            <p> Este é o meu primeiro site pessoal. Nele você encontrará informações sobre minha pessoa, meus projetos e experiências.</p>
+            <p class="destaque"> Neste site você poderá ver o uso de HTML5, CSS3, e JavaScript. ESPERO QUE VOCÊ GOSTE!</p>
+        </section>
+        <section>
+            <h2>Meu Portfólio</h2>
+            <p>Aqui você encontrará alguns dos meus projetos mais recentes.</p>
+            <button onclick="window.location.href='./portfolio.html'" class="btn-projetos">Projetos</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Meu Site Pessoal.</p>
+    </footer>
+    <button id="tema-btn">🌙 Tema Escuro</button>
+    <script src="./js/script.js"></script>
+</body>
+</html>

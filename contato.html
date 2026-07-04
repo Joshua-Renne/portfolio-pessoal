@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Joshua Rennê">
+    <meta name="description" content="Página de Contato">
+    <title>Contato | Site Pessoal</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <a href="./index.html" class="logo">Site Pessoal</a>
+            <button id="menu-toggle" aria-label="Abrir menu">☰</button>
+            <nav id="main-menu">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./sobre.html">Sobre</a></li>
+                    <li><a href="./portfolio.html">Portfólio</a></li>
+                    <li><a href="./contato.html" class="active">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section>
+            <h1>Fale Comigo</h1>
+            <p>Gostou do que viu? Ficarei feliz em receber suas mensagens!</p>
+            <a href="https://wa.me/553498391916">Meu Whatsapp</a>
+            <a href="https://github.com/Joshua-Renne">Meu Github</a>
+            <button class="btn-mensagem">Enviar mensagem</button>
+            
+            <form class="formulario-contato escondido">
+                <label for="name-usuario">Nome</label>
+                <input type="text" class="input-name"/>
+
+                <label for="email-usuario">Email</label>
+                <input type="email" class="input-email"/>
+
+                <label for="mensagem-usuario">Mensagem</label>
+                <textarea class="input-mensagem"></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+        <p class="feedback"></p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Meu Site Pessoal.</p>
+    </footer>
+    <button id="tema-btn">🌙 Tema Escuro</button>
+    <script src="./js/formulario-contato.js"></script>
+    <script src="./js/script.js"></script>
+</body>
+</html>
